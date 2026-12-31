@@ -2,7 +2,7 @@
 const int HealthThresholdWounded = 50;
 
 int playerHealth = 80;
-int enemyDamage = -10;
+int enemyDamage = 10;
 bool hasShield = false;
 bool isEnemyAlive = true;
 
